@@ -1,0 +1,88 @@
+.caption{
+    height: 156px;
+}
+
+
+/* Footer */
+
+.footer{
+    font-size: 0.95rem;
+}
+
+.footer-links li{
+    margin-bottom: 8px;
+}
+
+.footer-links a{
+    color: #adb5bd;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover{
+    color: #fff;
+    padding-right: 6px;
+}
+
+
+/* Hero Section */
+
+.hero-section{
+    background: linear-gradient(135deg,#f8f9fa,#eef1f5);
+}
+
+
+/* Product Card */
+
+.product-card{
+    transition: all .3s ease;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.product-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.1);
+}
+
+
+/* Product Image */
+
+.product-image{
+    height: 240px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.product-card:hover .product-image{
+    transform: scale(1.05);
+}
+.btn{
+    transition: .3s;
+}
+
+.btn:hover{
+    transform: translateY(-2px);
+}
+body{
+    font-family: "Vazirmatn", sans-serif;
+}
+.card{
+    border-radius: 18px;
+}
+
+.card-header{
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.list-group-item{
+    border: none;
+    padding: 14px 18px;
+    transition: .3s;
+}
+
+.list-group-item:hover{
+    background: #f8f9fa;
+    padding-right: 24px;
+    color: #0d6efd;
+}
